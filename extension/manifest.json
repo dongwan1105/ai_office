@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "AI OFFICE 분할 화면 연결",
+  "version": "1.0.0",
+  "description": "AI OFFICE에서 기존 대화 열기를 누르면 Chrome 분할 화면 오른쪽에 대화를 엽니다.",
+  "minimum_chrome_version": "155",
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [{
+    "matches": ["https://ai-office-iota-henna.vercel.app/*"],
+    "js": ["content.js"],
+    "run_at": "document_start"
+  }]
+}
