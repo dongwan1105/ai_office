@@ -9,7 +9,7 @@
 <dialog id="modal"></dialog><input type="file" id="importFile" accept="application/json,.json" hidden><div class="toast hidden" id="toast" role="status"></div>
 <script>
 // 배포 시 원하는 경우 공개 URL + publishable key만 아래에 설정. 비밀 키는 절대 넣지 마세요.
-const DEFAULT_CLOUD={url:'',key:''};
+const DEFAULT_CLOUD={url:'https://hiaeepitgweakdjagulg.supabase.co',key:'sb_publishable_JTUqQAyByUzlO4WETGBG4w_AT93k50b'};
 const STORAGE='ai-office-v1-state', CLOUD_CONFIG='ai-office-v1-cloud-config';
 const $=id=>document.getElementById(id), esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const id=()=>globalThis.crypto?.randomUUID?.()||Date.now().toString(36)+Math.random().toString(36).slice(2);const statusLabels={idle:'대기',working:'진행 중',review:'검토 대기',done:'완료'};const colors=['#b5c9da','#b9cbb8','#d9c5ad','#b9b9dc','#c5b6ca','#aed2d4','#d9c5a4'];const icons=['▣','◆','✦','∑','⌘','◈','▶','✎','▤'];
